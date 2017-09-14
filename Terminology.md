@@ -10,7 +10,7 @@
 - std of AOI fixNum -- AOI中fixation的个数标准差
 
 ### 1.3 saccade -- 扫略
-- saccade distant -- 扫略距离
+- saccade distance -- 扫略距离
 
 ### 1.4 Visual Entropy -- 眼动序列熵（1983）
 
