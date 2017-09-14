@@ -6,8 +6,8 @@
 
 ### 1.2 AOI -- 视觉注意区域
 - number of AOIs -- 视觉注视区域个数
-- mean of number of fixations in AOIs -- AOI中fixation的个数均值
-- std of number of fixations in AOIs -- AOI中fixation的个数标准差
+- mean of AOI fixNum -- AOI中fixation的个数均值
+- std of AOI fixNum -- AOI中fixation的个数标准差
 
 ### 1.3 saccade -- 扫略
 - saccade distant -- 扫略距离
