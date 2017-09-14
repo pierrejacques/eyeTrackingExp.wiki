@@ -2,12 +2,15 @@ Welcome to the eyeTrackingExp wiki!
 
 ### 1 Terminology
 1.1 fixation -- 注视
-- fixation amount -- 注视个数
+- number of fixations -- 注视个数
 - fixation duration -- 注视持续时长
+- mean of duration -- 持续时长的均值
+- std of duration -- 持续时长的标准差
 
 1.2 AOI -- 视觉注意区域
-- AOI amount -- 视觉注视区域个数
-- amount of fixations in AOI -- AOI中fixation的个数
+- number of AOIs -- 视觉注视区域个数
+- mean of number of fixations in AOIs -- AOI中fixation的个数均值
+- std of number of fixations in AOIs -- AOI中fixation的个数标准差
 
 1.3 saccade -- 扫略
 - saccade distant -- 扫略距离
