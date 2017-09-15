@@ -2,7 +2,7 @@
 here we make our appointment on those decision's
 
 1. example image:
-`img original mark 28`
+`img original mark 17`
 
 1. major analyzing standard error for heat maps:
 `sigma = 30px`
